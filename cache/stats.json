@@ -8,10 +8,10 @@
     "loc_del": 2605
   },
   "homelab": {
-    "updated": 1796645101,
-    "uptime_seconds": 861611,
+    "updated": 1796699101,
+    "uptime_seconds": 915611,
     "containers_running": 19,
-    "mem_used_bytes": 27560927264,
+    "mem_used_bytes": 23447868192,
     "mem_total_bytes": 67406503936
   }
 }
